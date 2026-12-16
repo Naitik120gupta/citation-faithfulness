@@ -1,0 +1,62 @@
+[
+  {
+    "doi": "10.7554/eLife.00013",
+    "title": "A bacterial sulfonolipid triggers multicellular development in the closest living relatives of animals",
+    "claim": "A sulfonolipid produced by the bacterium Algoriphagus machipongonensis induces rosette colony development in the choanoflagellate Salpingoeca rosetta.",
+    "expected": "SUPPORTED",
+    "verdict": "SUPPORTED",
+    "ok": true,
+    "reason": "The source explicitly states that A. machipongonensis induces rosette colony development and that the inducing factor is a sulfonolipid.",
+    "note": "The abstract states exactly this."
+  },
+  {
+    "doi": "10.3390/nu13020617",
+    "title": "Upregulation of Vitamin C Transporter Functional Expression in 5xFAD Mouse Intestine",
+    "claim": "In the 5xFAD mouse model of Alzheimer's disease, serum ascorbic acid levels were markedly lower than in controls.",
+    "expected": "SUPPORTED",
+    "verdict": "SUPPORTED",
+    "ok": true,
+    "reason": "The source explicitly states that serum AA levels were markedly lower in 5xFAD mice compared to controls.",
+    "note": "Abstract: serum AA in 5xFAD mice was markedly lower than controls."
+  },
+  {
+    "doi": "10.3390/ijerph17124609",
+    "title": "COVID-19 and Dentistry: Prevention in Dental Practice, a Literature Review",
+    "claim": "This narrative review on COVID-19 and dentistry selected twelve articles.",
+    "expected": "SUPPORTED",
+    "verdict": "SUPPORTED",
+    "ok": true,
+    "reason": "The source explicitly states that twelve articles were selected for the review.",
+    "note": "Abstract: twelve articles were selected."
+  },
+  {
+    "doi": "10.3390/ijerph17082690",
+    "title": "Coronavirus Diseases (COVID-19) Current Status and Future Perspectives: A Narrative Review",
+    "claim": "The World Health Organization declared SARS-CoV-2 a global pandemic in January 2020.",
+    "expected": "CONTRADICTED",
+    "verdict": "CONTRADICTED",
+    "ok": true,
+    "reason": "The source states the declaration occurred in March 2020, not January 2020.",
+    "note": "Abstract says the declaration was in March 2020, not January."
+  },
+  {
+    "doi": "10.3390/ijerph18052470",
+    "title": "Impact of COVID-19 on Mental Health in Adolescents: A Systematic Review",
+    "claim": "The systematic review followed PRISMA guidelines and analysed 16 studies with over 400,000 participants.",
+    "expected": "CONTRADICTED",
+    "verdict": "CONTRADICTED",
+    "ok": true,
+    "reason": "The source reports 40,076 participants, not over 400,000.",
+    "note": "Abstract says 40,076 participants, not over 400,000 (a distorted number)."
+  },
+  {
+    "doi": "10.3390/nu12061562",
+    "title": "Strengthening the Immune System and Reducing Inflammation and Oxidative Stress through Diet and Nutrition: Considerations during the COVID-19 Crisis",
+    "claim": "The paper shows that vitamin D supplementation reduces COVID-19 mortality.",
+    "expected": "NOT_ENOUGH_INFO",
+    "verdict": "NOT_ENOUGH_INFO",
+    "ok": true,
+    "reason": "The source does not mention any effect of vitamin D supplementation on COVID-19 mortality.",
+    "note": "Abstract discusses protein, vitamin A and zinc, not vitamin D or mortality."
+  }
+]
